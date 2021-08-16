@@ -10,7 +10,7 @@ When you design your software you tend to think of nouns or things rather than a
 
 Let's say you want to write a method that greets somebody and prints a message to the console. You can not put a function isolated on its own, you have to make it part of a class. You'll have to create a Greeter class that has the greeting method.
 
-`
+```java
 package io.javabrains;
 
 public class Greeter {
@@ -25,4 +25,4 @@ public class Greeter {
 	}
 }
 
-`
+```
