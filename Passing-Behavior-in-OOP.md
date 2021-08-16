@@ -14,9 +14,9 @@ Let's say you want to write a method that greets somebody and prints a message t
 package io.javabrains;
 
 public class Greeter {
-	public void greet() {
-		System.out.println("Hello, World!");
-	}
+  public void greet() {
+    System.out.println("Hello, World!");
+  }
 
 	public static void main(String[] args) {
 		Greeter greeter = new Greeter();
